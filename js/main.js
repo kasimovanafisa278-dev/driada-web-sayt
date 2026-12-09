@@ -129,15 +129,6 @@
     }
   }
 
-  /* Video: pause when out of view (saves battery) */
-  var video = $('.hero__video');
-  if (video && 'IntersectionObserver' in window) {
-    new IntersectionObserver(function (en) {
-      if (en[0].isIntersecting) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
-      else video.pause();
-    }).observe(video);
-  }
-
   /* GSAP animations */
   window.addEventListener('load', function () {
     if (!window.gsap || !window.ScrollTrigger) { document.documentElement.classList.add('no-gsap'); return; }
@@ -155,7 +146,7 @@
       tl.from('.hero__video', { opacity: 0, scale: 1.12, duration: 1.6, ease: 'power2.out' }, 0);
     }
 
-    // Hero video subtle parallax (desktop)
+    // Hero image subtle parallax (desktop)
     ScrollTrigger.matchMedia({
       '(min-width: 901px)': function () {
         gsap.to('.hero__video', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
