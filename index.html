@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Driada — Eco Resto-Bar в Ташкенте · доставка и полуфабрикаты</title>
-  <meta name="description" content="Driada Eco Resto-Bar — самое зелёное место Ташкента под тенью платанов. Европейская и национальная кухня, мангал и смокер, бизнес-ланч, доставка и домашние полуфабрикаты. Буюк Ипак Йули, 418.">
-  <meta name="theme-color" content="#1F2E1A">
+  <title>Driada — Eco Resto-Bar в Ташкенте · бизнес-ланч, фаст фуд, полуфабрикаты, доставка</title>
+  <meta name="description" content="Driada Eco Resto-Bar — самое зелёное место Ташкента под тенью платанов. Европейская и национальная кухня, мангал и смокер, бизнес-ланч, фаст фуд, домашние полуфабрикаты и доставка. Буюк Ипак Йули, 418.">
+  <meta name="theme-color" content="#FBF6EC">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/favicon.png">
 
   <meta property="og:type" content="restaurant">
   <meta property="og:title" content="Driada — Eco Resto-Bar · Ташкент">
-  <meta property="og:description" content="Под тенью платанов. Кухня, доставка и домашние полуфабрикаты.">
-  <meta property="og:image" content="assets/food/b_set.webp">
+  <meta property="og:description" content="Под тенью платанов. Кухня, бизнес-ланч, фаст фуд, полуфабрикаты и доставка.">
+  <meta property="og:image" content="assets/img/hero-sign.jpg">
   <meta property="og:locale" content="ru_RU">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 
   <script type="application/ld+json">
@@ -25,8 +25,8 @@
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "name": "Driada Eco Resto-Bar",
-    "image": "assets/food/b_set.webp",
-    "servesCuisine": ["Европейская", "Национальная узбекская"],
+    "image": "assets/img/hero-sign.jpg",
+    "servesCuisine": ["Европейская", "Национальная узбекская", "Фаст фуд"],
     "telephone": "+998990102220",
     "address": {
       "@type": "PostalAddress",
@@ -34,6 +34,7 @@
       "addressLocality": "Ташкент",
       "addressCountry": "UZ"
     },
+    "geo": { "@type": "GeoCoordinates", "latitude": 41.3515675, "longitude": 69.3859933 },
     "openingHours": "Mo-Su 11:00-23:00",
     "hasMenu": "https://weblick.github.io/Driada/",
     "sameAs": [
@@ -52,23 +53,26 @@
   <header class="header" id="top">
     <div class="container header__row">
       <a class="header__logo" href="#top" aria-label="Driada — на главную">
-        <img src="assets/img/logo-white.png" alt="Driada Eco Resto-Bar" width="120" height="105">
+        <img src="assets/img/logo-green.png" alt="Driada Eco Resto-Bar" width="120" height="105">
       </a>
       <nav class="nav" id="nav" aria-label="Основная навигация">
-        <a href="#about">О нас</a>
-        <a href="#menu">Меню</a>
+        <a href="#taste">Меню</a>
         <a href="#lunch">Бизнес-ланч</a>
         <a href="#semi">Полуфабрикаты</a>
         <a href="#delivery">Доставка</a>
+        <a href="#about">О нас</a>
         <a href="#contacts">Контакты</a>
         <a class="nav__phone" href="tel:+998990102220">+998 99 010 22 20</a>
       </nav>
       <div class="header__actions">
         <a class="header__tel" href="tel:+998990102220" aria-label="Позвонить">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>
+          <span class="header__tel-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg></span>
           <span>+998 99 010 22 20</span>
         </a>
-        <a class="btn btn--ivory btn--sm" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">Заказать</a>
+        <a class="btn btn--tomato btn--sm" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bag"/></svg>
+          Заказать
+        </a>
         <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
           <span></span><span></span>
         </button>
@@ -79,155 +83,203 @@
   <main id="main">
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="blob blob--1" aria-hidden="true"></div>
+      <div class="blob blob--2" aria-hidden="true"></div>
+      <div class="blob blob--3" aria-hidden="true"></div>
       <div class="leaves" aria-hidden="true"></div>
 
       <div class="container hero__grid">
         <div class="hero__text">
-          <p class="eyebrow"><span class="dot"></span> Eco Resto-Bar · Ташкент</p>
+          <p class="pill"><span class="pill__dot"></span> Eco Resto-Bar · Ташкент</p>
           <h1 class="hero__title">
             <span class="line"><span>Под тенью</span></span>
-            <span class="line"><span><em>платанов</em></span></span>
+            <span class="line"><span><em>платанов</em><svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17C60 7 130 4 296 12"/></svg></span></span>
           </h1>
-          <p class="hero__lead">Самое зелёное место города. Европейская и национальная кухня, мангал и смокер, бизнес-ланчи, доставка и домашние полуфабрикаты.</p>
+          <p class="hero__lead">Самое зелёное место города. Плов, шашлык на углях, мясо из смокера, сочные бургеры и домашние полуфабрикаты — в зале под деревьями или с доставкой к вам.</p>
           <div class="hero__cta">
-            <a class="btn btn--ivory" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">
-              Меню и заказ онлайн
+            <a class="btn btn--tomato btn--lg" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">
+              Заказать доставку
               <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
-            <a class="btn btn--ghost" href="tel:+998990102220">
+            <a class="btn btn--outline btn--lg" href="tel:+998990102220">
               <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>
-              Позвонить
+              Забронировать стол
             </a>
           </div>
           <ul class="hero__facts">
-            <li><strong>0 сум</strong><span>доставка до&nbsp;2&nbsp;км</span></li>
-            <li><strong>24/7</strong><span>принимаем заказы</span></li>
-            <li><strong>11–23</strong><span>ежедневно</span></li>
+            <li class="fact fact--leaf"><strong>0 сум</strong><span>доставка до 2 км</span></li>
+            <li class="fact fact--sun"><strong>24/7</strong><span>принимаем заказы</span></li>
+            <li class="fact fact--peach"><strong>11–23</strong><span>ежедневно</span></li>
           </ul>
         </div>
 
-        <div class="hero__frame">
+        <div class="hero__visual">
           <div class="hero__arch">
-            <img class="hero__video" src="assets/img/hero-sign.jpg" alt="Вывеска Driada Eco Resto-Bar под кронами платанов" width="714" height="1280" fetchpriority="high">
-            <div class="hero__veil" aria-hidden="true"></div>
+            <img class="hero__photo" src="assets/img/hero-sign.jpg" alt="Вывеска Driada Eco Resto-Bar под кронами платанов" width="714" height="1280" fetchpriority="high">
           </div>
-          <div class="hero__badge">
-            <svg viewBox="0 0 24 24"><use href="#i-pin"/></svg>
-            Буюк Ипак Йули, 418
+          <img class="float float--1" src="assets/food/c13.webp" alt="" width="720" height="720" aria-hidden="true">
+          <img class="float float--2" src="assets/food/r02_08.webp" alt="" width="720" height="540" aria-hidden="true">
+          <img class="float float--3" src="assets/food/r08_03.webp" alt="" width="720" height="540" aria-hidden="true">
+
+          <div class="sticker" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <defs><path id="circlePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+              <text><textPath href="#circlePath">БЕСПЛАТНАЯ ДОСТАВКА · ДО 2 КМ · БЕСПЛАТНАЯ ДОСТАВКА · ДО 2 КМ ·</textPath></text>
+            </svg>
+            <span class="sticker__core"><svg viewBox="0 0 24 24"><use href="#i-scooter"/></svg></span>
+          </div>
+
+          <div class="mini-card">
+            <span class="mini-card__ico">🍱</span>
+            <span><strong>Бизнес-ланч</strong><small>доставка 12:00–13:00</small></span>
+          </div>
+          <div class="mini-card mini-card--2">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+            <span><strong>Буюк Ипак Йули, 418</strong><small>ориентир: Cardio Life</small></span>
           </div>
         </div>
       </div>
-
-      <a class="hero__scroll" href="#about" aria-label="Листать вниз">
-        <span></span>
-      </a>
     </section>
 
     <!-- ============ MARQUEE ============ -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <span>Плов</span><i>✦</i><span>Шашлык на углях</span><i>✦</i><span>Стейки</span><i>✦</i><span>Мясо из смокера</span><i>✦</i><span>Самса</span><i>✦</i><span>Пельмени</span><i>✦</i><span>Долма</span><i>✦</i><span>Салаты</span><i>✦</i><span>Десерты</span><i>✦</i>
-        <span>Плов</span><i>✦</i><span>Шашлык на углях</span><i>✦</i><span>Стейки</span><i>✦</i><span>Мясо из смокера</span><i>✦</i><span>Самса</span><i>✦</i><span>Пельмени</span><i>✦</i><span>Долма</span><i>✦</i><span>Салаты</span><i>✦</i><span>Десерты</span><i>✦</i>
+        <span>Плов</span><i>✿</i><span>Шашлык на углях</span><i>✿</i><span>Бургеры и фри</span><i>✿</i><span>Стейки</span><i>✿</i><span>Мясо из смокера</span><i>✿</i><span>Самса</span><i>✿</i><span>Пельмени</span><i>✿</i><span>Долма</span><i>✿</i><span>Десерты</span><i>✿</i>
+        <span>Плов</span><i>✿</i><span>Шашлык на углях</span><i>✿</i><span>Бургеры и фри</span><i>✿</i><span>Стейки</span><i>✿</i><span>Мясо из смокера</span><i>✿</i><span>Самса</span><i>✿</i><span>Пельмени</span><i>✿</i><span>Долма</span><i>✿</i><span>Десерты</span><i>✿</i>
       </div>
     </div>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="section about" id="about">
-      <div class="container about__grid">
-        <div class="about__collage">
-          <figure class="about__img about__img--a reveal"><img src="assets/food/b_chef.webp" alt="Шеф готовит стейк" loading="lazy" width="750" height="1000"></figure>
-          <figure class="about__img about__img--b reveal"><img src="assets/food/r02_08.webp" alt="Салат «Лесная свежесть»" loading="lazy" width="720" height="540"></figure>
-          <div class="about__stamp reveal">
-            <img src="assets/img/logo-green.png" alt="" loading="lazy">
-          </div>
+    <!-- ============ CATEGORIES ============ -->
+    <section class="section cats" id="taste">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="kicker">Меню Driada</p>
+          <h2 class="h2 reveal">Что хочется <em>сегодня?</em></h2>
+          <p class="section__sub reveal">Выберите настроение — от быстрого обеда до ужина у мангала.</p>
         </div>
-        <div class="about__text">
-          <p class="eyebrow eyebrow--dark">О нас</p>
-          <h2 class="h2 reveal">Островок природы<br><em>в центре города</em></h2>
-          <p class="reveal">Driada — эко resto-bar среди вековых платанов. Прозрачные стены, живые растения и натуральные материалы: кажется, что обедаешь прямо под кронами деревьев.</p>
-          <p class="reveal">Мы соединяем ресторанную кухню и барную культуру: европейские и национальные блюда, мясо на мангале и из смокера, свежие салаты и десерты. Атмосфера — спокойная и дружелюбная, без строгого дресс-кода.</p>
-          <ul class="ticks reveal">
-            <li>Европейская и национальная кухня</li>
-            <li>Мангал, смокер и стейки</li>
-            <li>Бизнес-ланч</li>
-            <li>Фаст фуд</li>
-            <li>Полуфабрикаты</li>
-          </ul>
+
+        <div class="cats__grid">
+          <a class="cat cat--peach" href="#lunch">
+            <span class="cat__text"><strong>Бизнес-ланч</strong><small>Горячее + салат и хлеб в подарок</small></span>
+            <img src="assets/food/c01.webp" alt="Котлета по-киевски с гарниром" loading="lazy" width="720" height="720">
+            <span class="cat__go" aria-hidden="true">→</span>
+          </a>
+          <a class="cat cat--sun" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">
+            <span class="cat__text"><strong>Фаст фуд</strong><small>Фри, крылышки, закуски к пенному</small></span>
+            <img src="assets/food/r12_03.webp" alt="Картофель фри с соусом" loading="lazy" width="720" height="540">
+            <span class="cat__go" aria-hidden="true">→</span>
+          </a>
+          <a class="cat cat--tomato" href="#menu">
+            <span class="cat__text"><strong>Мангал и смокер</strong><small>Шашлыки, стейки, Smoky Bull</small></span>
+            <img src="assets/food/r10_01.webp" alt="Стейк T-bone" loading="lazy" width="658" height="720">
+            <span class="cat__go" aria-hidden="true">→</span>
+          </a>
+          <a class="cat cat--sage" href="#menu">
+            <span class="cat__text"><strong>Национальная кухня</strong><small>Плов, манты, долма, лагман</small></span>
+            <img src="assets/food/c07.webp" alt="Манты" loading="lazy" width="720" height="549">
+            <span class="cat__go" aria-hidden="true">→</span>
+          </a>
+          <a class="cat cat--mint" href="#menu">
+            <span class="cat__text"><strong>Салаты</strong><small>Свежие, сытные, фирменные</small></span>
+            <img src="assets/food/r02_02.webp" alt="Салат «Цезарь» с курицей" loading="lazy" width="658" height="720">
+            <span class="cat__go" aria-hidden="true">→</span>
+          </a>
+          <a class="cat cat--lilac" href="#semi">
+            <span class="cat__text"><strong>Полуфабрикаты</strong><small>Самса, пельмени, долма — готовьте дома</small></span>
+            <img src="assets/food/r03_04.webp" alt="Самса" loading="lazy" width="720" height="720">
+            <span class="cat__go" aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ============ MENU ============ -->
+    <!-- ============ MENU HITS ============ -->
     <section class="section menu" id="menu">
       <div class="container">
         <div class="section__head">
           <div>
-            <p class="eyebrow eyebrow--dark">Меню</p>
+            <p class="kicker">Хиты</p>
             <h2 class="h2 reveal">Любимые блюда <em>гостей</em></h2>
           </div>
           <div class="tabs" role="tablist" aria-label="Категории меню">
             <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">Все</button>
-            <button class="tab" role="tab" aria-selected="false" data-filter="grill">Мангал и смокер</button>
-            <button class="tab" role="tab" aria-selected="false" data-filter="national">Национальная</button>
-            <button class="tab" role="tab" aria-selected="false" data-filter="salad">Салаты и закуски</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="grill">🔥 Мангал</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="national">🫕 Национальная</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="fast">🍟 Фаст фуд</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="salad">🥗 Салаты и десерты</button>
           </div>
         </div>
 
         <div class="dishes" id="dishes">
-          <article class="dish dish--wide" data-cat="grill">
-            <div class="dish__img"><img src="assets/food/b_bull.webp" alt="Smoky Bull — мясо из смокера" loading="lazy" width="1000" height="667"></div>
-            <div class="dish__body"><span class="tag">Смокер</span><h3>Smoky Bull</h3><p>Брискет, томлённый на древесном дыму.</p></div>
+          <article class="dish" data-cat="grill">
+            <div class="dish__img"><img src="assets/food/b_bull.webp" alt="Smoky Bull — мясо из смокера" loading="lazy" width="1000" height="667"><span class="badge badge--tomato">Хит</span></div>
+            <div class="dish__body"><span class="chip chip--tomato">Смокер</span><h3>Smoky Bull</h3><p>Брискет, томлённый на древесном дыму.</p></div>
+          </article>
+          <article class="dish" data-cat="national">
+            <div class="dish__img"><img src="assets/food/b_osh.webp" alt="Самарканд зиғир оши" loading="lazy" width="1000" height="667"><span class="badge badge--sun">11:00–15:00</span></div>
+            <div class="dish__body"><span class="chip chip--sun">Каждый день</span><h3>Самарканд зиғир оши</h3><p>Фирменный обеденный плов.</p></div>
           </article>
           <article class="dish" data-cat="grill">
             <div class="dish__img"><img src="assets/food/r10_01.webp" alt="Стейк T-bone" loading="lazy" width="658" height="720"></div>
-            <div class="dish__body"><span class="tag">Стейки</span><h3>Стейк T-bone</h3><p>Прожарка по вашему вкусу.</p></div>
+            <div class="dish__body"><span class="chip chip--tomato">Стейки</span><h3>Стейк T-bone</h3><p>Прожарка по вашему вкусу.</p></div>
           </article>
-          <article class="dish" data-cat="national">
-            <div class="dish__img"><img src="assets/food/b_osh.webp" alt="Самарканд зиғир оши" loading="lazy" width="1000" height="667"></div>
-            <div class="dish__body"><span class="tag">Каждый день 11:00–15:00</span><h3>Самарканд зиғир оши</h3><p>Фирменный обеденный плов.</p></div>
+          <article class="dish" data-cat="fast">
+            <div class="dish__img"><img src="assets/food/r05_06.webp" alt="Горячий сет к пенному" loading="lazy" width="720" height="540"><span class="badge badge--sun">Для компании</span></div>
+            <div class="dish__body"><span class="chip chip--sun">Фаст фуд</span><h3>Горячий сет</h3><p>Крылышки, кольца, колбаски — к пенному.</p></div>
+          </article>
+          <article class="dish" data-cat="salad">
+            <div class="dish__img"><img src="assets/food/r02_03.webp" alt="Салат «Driada»" loading="lazy" width="720" height="720"><span class="badge badge--leaf">Фирменный</span></div>
+            <div class="dish__body"><span class="chip chip--leaf">Салаты</span><h3>Салат «Driada»</h3><p>Наш фирменный салат.</p></div>
           </article>
           <article class="dish" data-cat="grill">
             <div class="dish__img"><img src="assets/food/r08_06.webp" alt="Шашлык из бараньей корейки «Чурраско»" loading="lazy" width="540" height="720"></div>
-            <div class="dish__body"><span class="tag">Мангал</span><h3>Корейка «Чурраско»</h3><p>Баранья корейка на шампурах.</p></div>
+            <div class="dish__body"><span class="chip chip--tomato">Мангал</span><h3>Корейка «Чурраско»</h3><p>Баранья корейка на шампурах.</p></div>
           </article>
-          <article class="dish" data-cat="salad">
-            <div class="dish__img"><img src="assets/food/r02_03.webp" alt="Салат «Driada»" loading="lazy" width="720" height="720"></div>
-            <div class="dish__body"><span class="tag">Фирменный</span><h3>Салат «Driada»</h3><p>Наш фирменный салат.</p></div>
-          </article>
-          <article class="dish dish--wide" data-cat="grill">
-            <div class="dish__img"><img src="assets/food/b_set.webp" alt="Шашлычный сет" loading="lazy" width="1000" height="750"></div>
-            <div class="dish__body"><span class="tag">Для компании</span><h3>Шашлыки и барбекю</h3><p>Говядина, баранина, перепёлка — на углях.</p></div>
+          <article class="dish" data-cat="fast">
+            <div class="dish__img"><img src="assets/food/r12_03.webp" alt="Классический картофель фри" loading="lazy" width="720" height="540"></div>
+            <div class="dish__body"><span class="chip chip--sun">Фаст фуд</span><h3>Картофель фри</h3><p>Хрустящий, с соусом.</p></div>
           </article>
           <article class="dish" data-cat="national">
             <div class="dish__img"><img src="assets/food/c07.webp" alt="Манты" loading="lazy" width="720" height="549"></div>
-            <div class="dish__body"><span class="tag">Национальная</span><h3>Манты</h3><p>Сочные, с мясом.</p></div>
+            <div class="dish__body"><span class="chip chip--sage">Национальная</span><h3>Манты</h3><p>Сочные, с мясом.</p></div>
+          </article>
+          <article class="dish" data-cat="grill">
+            <div class="dish__img"><img src="assets/food/r08_11.webp" alt="Перепёлка на шампурах «Чурраско»" loading="lazy" width="720" height="480"></div>
+            <div class="dish__body"><span class="chip chip--tomato">Мангал</span><h3>Перепёлка «Чурраско»</h3><p>На шампурах, на углях.</p></div>
           </article>
           <article class="dish" data-cat="salad">
             <div class="dish__img"><img src="assets/food/r02_07.webp" alt="Салат «Burrata» с соусом песто" loading="lazy" width="720" height="480"></div>
-            <div class="dish__body"><span class="tag">Салаты</span><h3>Burrata с песто</h3><p>Томаты, буррата, соус песто.</p></div>
+            <div class="dish__body"><span class="chip chip--leaf">Салаты</span><h3>Burrata с песто</h3><p>Томаты, буррата, соус песто.</p></div>
+          </article>
+          <article class="dish" data-cat="fast">
+            <div class="dish__img"><img src="assets/food/r05_02.webp" alt="Гарлики чесночные" loading="lazy" width="720" height="540"></div>
+            <div class="dish__body"><span class="chip chip--sun">Закуски</span><h3>Гарлики</h3><p>Чесночные гренки к пенному.</p></div>
           </article>
           <article class="dish" data-cat="national">
             <div class="dish__img"><img src="assets/food/c12.webp" alt="Долма" loading="lazy" width="720" height="720"></div>
-            <div class="dish__body"><span class="tag">Национальная</span><h3>Долма</h3><p>В виноградных листьях, со сметанным соусом.</p></div>
-          </article>
-          <article class="dish" data-cat="salad">
-            <div class="dish__img"><img src="assets/food/r01_06.webp" alt="Мясное ассорти" loading="lazy" width="720" height="720"></div>
-            <div class="dish__body"><span class="tag">Закуски</span><h3>Мясное ассорти</h3><p>Холодная закуска к столу.</p></div>
+            <div class="dish__body"><span class="chip chip--sage">Национальная</span><h3>Долма</h3><p>В виноградных листьях, со сметанным соусом.</p></div>
           </article>
           <article class="dish" data-cat="grill">
             <div class="dish__img"><img src="assets/food/r09_03.webp" alt="Сазан на углях" loading="lazy" width="720" height="480"></div>
-            <div class="dish__body"><span class="tag">Рыба</span><h3>Сазан на углях</h3><p>Целиком, с овощами.</p></div>
+            <div class="dish__body"><span class="chip chip--tomato">Рыба</span><h3>Сазан на углях</h3><p>Целиком, с овощами.</p></div>
           </article>
           <article class="dish" data-cat="salad">
-            <div class="dish__img"><img src="assets/food/r16_04.webp" alt="Мороженое под бельгийским шоколадом" loading="lazy" width="540" height="720"></div>
-            <div class="dish__body"><span class="tag">Десерт</span><h3>Мороженое</h3><p>С фруктами под бельгийским шоколадом.</p></div>
+            <div class="dish__img"><img src="assets/food/r16_04.webp" alt="Мороженое под бельгийским шоколадом" loading="lazy" width="540" height="720"><span class="badge badge--blush">Десерт</span></div>
+            <div class="dish__body"><span class="chip chip--blush">Десерты</span><h3>Мороженое</h3><p>С фруктами под бельгийским шоколадом.</p></div>
+          </article>
+          <article class="dish" data-cat="national">
+            <div class="dish__img"><img src="assets/food/r01_06.webp" alt="Мясное ассорти" loading="lazy" width="720" height="720"></div>
+            <div class="dish__body"><span class="chip chip--sage">Закуски</span><h3>Мясное ассорти</h3><p>Холодная закуска к столу.</p></div>
+          </article>
+          <article class="dish" data-cat="fast">
+            <div class="dish__img"><img src="assets/food/r03_04.webp" alt="Мини самса" loading="lazy" width="720" height="720"></div>
+            <div class="dish__body"><span class="chip chip--sun">Перекус</span><h3>Мини самса</h3><p>Горячая, с хрустящей корочкой.</p></div>
           </article>
         </div>
 
         <div class="center">
-          <a class="btn btn--olive" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">
-            Смотреть всё меню
+          <a class="btn btn--leaf btn--lg" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">
+            Открыть всё меню и заказать
             <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
         </div>
@@ -238,31 +290,31 @@
     <section class="section lunch" id="lunch">
       <div class="container lunch__grid">
         <div class="lunch__text">
-          <p class="eyebrow">Бизнес-ланч</p>
-          <h2 class="h2 h2--light reveal">«Что на обед?»</h2>
-          <p class="lead reveal">Горячее блюдо, а салат и хлеб — в подарок. Вкусный и сытный обед для продуктивного рабочего дня — в зале или с доставкой в офис.</p>
+          <p class="kicker kicker--tomato">Бизнес-ланч</p>
+          <h2 class="h2 reveal">«Что на <em>обед?»</em></h2>
+          <p class="lead reveal">Горячее блюдо, а <b>салат и хлеб — в подарок</b>. Вкусный и сытный обед для продуктивного дня — в зале под платанами или с доставкой в офис.</p>
           <div class="steps reveal">
-            <div class="step"><span class="step__n">до 11:00</span><span>принимаем заказы</span></div>
-            <div class="step"><span class="step__n">12:00–13:00</span><span>доставляем обед</span></div>
-            <div class="step"><span class="step__n">11:00–15:00</span><span>плов каждый день</span></div>
+            <div class="step"><span class="step__ico">⏰</span><span class="step__n">до 11:00</span><span>принимаем заказы</span></div>
+            <div class="step"><span class="step__ico">🛵</span><span class="step__n">12:00–13:00</span><span>доставляем обед</span></div>
+            <div class="step"><span class="step__ico">🍚</span><span class="step__n">11:00–15:00</span><span>плов каждый день</span></div>
           </div>
           <div class="chips reveal">
             <span>Котлета по-киевски</span><span>Бефстроганов</span><span>Гушт сай</span><span>Товук сай</span><span>Жареный лагман</span><span>Бифштекс</span><span>Люля-кебаб</span><span>Тефтели</span><span>Долма</span><span>Плов</span><span>Манты</span>
           </div>
           <div class="btn-row reveal">
-            <a class="btn btn--ivory" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">Заказать обед</a>
-            <a class="btn btn--ghost" href="https://t.me/driada_uz_bot" target="_blank" rel="noopener">
+            <a class="btn btn--tomato btn--lg" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">Заказать обед</a>
+            <a class="btn btn--outline btn--lg" href="https://t.me/driada_uz_bot" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tg"/></svg>
               Через Telegram-бот
             </a>
           </div>
         </div>
         <div class="lunch__visual">
-          <div class="lunch__plates">
-            <img class="plate plate--1" src="assets/food/c01.webp" alt="Котлета по-киевски с рисом и картофелем фри" loading="lazy" width="720" height="720">
-            <img class="plate plate--2" src="assets/food/c09.webp" alt="Бифштекс с гарниром" loading="lazy" width="720" height="720">
-            <img class="plate plate--3" src="assets/food/c13.webp" alt="Плов" loading="lazy" width="720" height="720">
-          </div>
+          <div class="lunch__ring" aria-hidden="true"></div>
+          <img class="plate plate--1" src="assets/food/c01.webp" alt="Котлета по-киевски с рисом и картофелем фри" loading="lazy" width="720" height="720">
+          <img class="plate plate--2" src="assets/food/c09.webp" alt="Бифштекс с гарниром" loading="lazy" width="720" height="720">
+          <img class="plate plate--3" src="assets/food/c13.webp" alt="Плов" loading="lazy" width="720" height="720">
+          <span class="gift">🎁 Салат и хлеб — в подарок</span>
           <button class="poster-btn" data-lightbox="assets/img/promo-business-lunch.jpg" data-alt="Афиша бизнес-ланча Driada">
             <img src="assets/img/promo-business-lunch.jpg" alt="Афиша: мы запустили бизнес-ланч" loading="lazy" width="941" height="1672">
             <span>Афиша</span>
@@ -276,15 +328,15 @@
       <div class="container">
         <div class="section__head">
           <div>
-            <p class="eyebrow eyebrow--dark">Готовьте дома</p>
+            <p class="kicker">Готовьте дома</p>
             <h2 class="h2 reveal">Домашние <em>полуфабрикаты</em></h2>
             <p class="section__sub reveal">Самса, пельмени, котлеты, долма, голубцы и домашнее тесто — по нашим рецептам. Закажите с доставкой до двери и приготовьте за несколько минут.</p>
           </div>
           <ul class="perks reveal">
-            <li><svg viewBox="0 0 24 24"><use href="#i-home"/></svg>Домашние рецепты</li>
-            <li><svg viewBox="0 0 24 24"><use href="#i-leaf"/></svg>Качественные ингредиенты</li>
-            <li><svg viewBox="0 0 24 24"><use href="#i-snow"/></svg>Удобно хранить</li>
-            <li><svg viewBox="0 0 24 24"><use href="#i-pot"/></svg>Быстро готовить</li>
+            <li><span><svg viewBox="0 0 24 24"><use href="#i-home"/></svg></span>Домашние рецепты</li>
+            <li><span><svg viewBox="0 0 24 24"><use href="#i-leaf"/></svg></span>Качественные ингредиенты</li>
+            <li><span><svg viewBox="0 0 24 24"><use href="#i-snow"/></svg></span>Удобно хранить</li>
+            <li><span><svg viewBox="0 0 24 24"><use href="#i-pot"/></svg></span>Быстро готовить</li>
           </ul>
         </div>
 
@@ -300,8 +352,8 @@
         <div class="semi__also reveal">
           <p><strong>Также в продаже:</strong> слоёное тесто, тесто для лагмана, котлеты из говядины и курицы, домашние фрикадельки.</p>
           <div class="btn-row">
-            <button class="btn btn--line" data-lightbox="assets/img/promo-polufabrikaty.jpg" data-alt="Список домашних полуфабрикатов Driada">Весь список</button>
-            <a class="btn btn--olive" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">Заказать с доставкой</a>
+            <button class="btn btn--outline" data-lightbox="assets/img/promo-polufabrikaty.jpg" data-alt="Список домашних полуфабрикатов Driada">Весь список</button>
+            <a class="btn btn--leaf" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">Заказать с доставкой</a>
           </div>
         </div>
       </div>
@@ -311,23 +363,14 @@
     <section class="section delivery" id="delivery">
       <div class="container delivery__grid">
         <div class="delivery__text">
-          <p class="eyebrow">Доставка</p>
+          <p class="kicker kicker--light">Доставка</p>
           <h2 class="h2 h2--light reveal">Driada — <em>у вас дома</em></h2>
-          <p class="lead reveal">Блюда ресторана, бизнес-ланчи и полуфабрикаты с доставкой по Ташкенту.</p>
+          <p class="lead lead--light reveal">Блюда ресторана, бизнес-ланчи, фаст фуд и полуфабрикаты с доставкой по Ташкенту.</p>
 
           <div class="terms reveal">
-            <div class="term">
-              <span class="term__big">0&nbsp;сум</span>
-              <span>Бесплатная доставка в радиусе 2&nbsp;км от ресторана</span>
-            </div>
-            <div class="term">
-              <span class="term__big">Яндекс</span>
-              <span>Дальше 2&nbsp;км отправляем Яндекс Доставкой — оплачивает клиент</span>
-            </div>
-            <div class="term">
-              <span class="term__big">24/7</span>
-              <span>Принимаем заказы круглосуточно, доставляем 11:00–23:00</span>
-            </div>
+            <div class="term"><span class="term__big">0&nbsp;сум</span><span>Бесплатно в радиусе 2&nbsp;км от ресторана</span></div>
+            <div class="term"><span class="term__big">Яндекс</span><span>Дальше 2&nbsp;км — Яндекс Доставкой, оплачивает клиент</span></div>
+            <div class="term"><span class="term__big">24/7</span><span>Принимаем заказы круглосуточно, доставляем 11:00–23:00</span></div>
           </div>
 
           <div class="ways reveal">
@@ -355,6 +398,32 @@
       </div>
     </section>
 
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__collage">
+          <figure class="about__img about__img--a reveal"><img src="assets/img/hero-sign.jpg" alt="Вход в Driada под платанами" loading="lazy" width="714" height="1280"></figure>
+          <figure class="about__img about__img--b reveal"><img src="assets/food/b_chef.webp" alt="Шеф готовит стейк" loading="lazy" width="750" height="1000"></figure>
+          <div class="about__stamp">
+            <img src="assets/img/logo-green.png" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="about__text">
+          <p class="kicker">О нас</p>
+          <h2 class="h2 reveal">Островок природы<br><em>в центре города</em></h2>
+          <p class="reveal">Driada — эко resto-bar среди вековых платанов. Прозрачные стены, живые растения и натуральные материалы: кажется, что обедаешь прямо под кронами деревьев.</p>
+          <p class="reveal">Мы соединяем ресторанную кухню и барную культуру: европейские и национальные блюда, мясо на мангале и из смокера, свежие салаты и десерты. Атмосфера — спокойная и дружелюбная, без строгого дресс-кода.</p>
+          <ul class="ticks reveal">
+            <li>Европейская и национальная кухня</li>
+            <li>Мангал, смокер и стейки</li>
+            <li>Бизнес-ланч</li>
+            <li>Фаст фуд</li>
+            <li>Полуфабрикаты</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ REVIEW ============ -->
     <section class="section review">
       <div class="container review__box reveal">
@@ -362,8 +431,8 @@
         <h2 class="h2">Вам понравилось?</h2>
         <p>Оставьте отзыв о Driada в Google — это очень помогает нам становиться лучше.</p>
         <div class="btn-row btn-row--center">
-          <a class="btn btn--olive" href="https://share.google/Ce0QopwpQhwkNQy4t" target="_blank" rel="noopener">⭐ Оставить отзыв</a>
-          <a class="btn btn--line" href="https://instagram.com/driada.uz" target="_blank" rel="noopener">Отзывы в Instagram</a>
+          <a class="btn btn--tomato" href="https://share.google/Ce0QopwpQhwkNQy4t" target="_blank" rel="noopener">⭐ Оставить отзыв</a>
+          <a class="btn btn--outline" href="https://instagram.com/driada.uz" target="_blank" rel="noopener">Отзывы в Instagram</a>
         </div>
       </div>
     </section>
@@ -372,7 +441,7 @@
     <section class="section contacts" id="contacts">
       <div class="container contacts__grid">
         <div class="contacts__info">
-          <p class="eyebrow eyebrow--dark">Контакты</p>
+          <p class="kicker">Контакты</p>
           <h2 class="h2 reveal">Как нас <em>найти</em></h2>
 
           <ul class="clist">
@@ -401,11 +470,11 @@
           </div>
 
           <div class="btn-row">
-            <a class="btn btn--olive" href="https://maps.app.goo.gl/kMc6QbD2cuySeX5c6" target="_blank" rel="noopener">
+            <a class="btn btn--leaf" href="https://maps.app.goo.gl/kMc6QbD2cuySeX5c6" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg>
               Как нас найти?
             </a>
-            <a class="btn btn--line" href="tel:+998990102220">Позвонить</a>
+            <a class="btn btn--outline" href="tel:+998990102220">Позвонить</a>
           </div>
         </div>
 
@@ -420,6 +489,10 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
+    <div class="container footer__cta">
+      <h2>Проголодались? <em>Мы уже готовим.</em></h2>
+      <a class="btn btn--tomato btn--lg" href="https://weblick.github.io/Driada/" target="_blank" rel="noopener">Заказать сейчас <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
     <div class="container footer__grid">
       <div class="footer__brand">
         <img src="assets/img/logo-ivory.png" alt="Driada Eco Resto-Bar" width="220" height="192" loading="lazy">
@@ -427,7 +500,7 @@
       </div>
       <div class="footer__col">
         <h3>Разделы</h3>
-        <a href="#about">О нас</a><a href="#menu">Меню</a><a href="#lunch">Бизнес-ланч</a><a href="#semi">Полуфабрикаты</a><a href="#delivery">Доставка</a>
+        <a href="#taste">Меню</a><a href="#lunch">Бизнес-ланч</a><a href="#semi">Полуфабрикаты</a><a href="#delivery">Доставка</a><a href="#about">О нас</a>
       </div>
       <div class="footer__col">
         <h3>Связь</h3>
@@ -466,7 +539,7 @@
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
       <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
-      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
       <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
       <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
       <symbol id="i-tg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M21.5 4.5 2.8 11.6c-.8.3-.8 1.4 0 1.6l4.6 1.5 1.8 5.5c.2.7 1.1.9 1.6.4l2.6-2.4 4.7 3.5c.6.4 1.4.1 1.6-.6L22.9 5.8c.2-.9-.6-1.6-1.4-1.3zM7.4 14.7l10.3-6.6-7.9 7.9"/></symbol>
@@ -481,6 +554,7 @@
       <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20 4C9 4 4 9 4 16c0 1.3.2 2.6.6 4 7.4 0 15.4-3 15.4-16z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4.6 20C8 15 11 12 15 9"/></symbol>
       <symbol id="i-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></symbol>
       <symbol id="i-pot" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 11h18M5 11v6a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-6M9 7c0-1 1-1 1-2s-1-1-1-2M13 7c0-1 1-1 1-2s-1-1-1-2"/></symbol>
+      <symbol id="i-scooter" viewBox="0 0 24 24"><circle cx="6" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8.6 17h6.8l2-6H14M15 5h2l1.4 6M3 11h7v4"/></symbol>
       <symbol id="i-maple" viewBox="0 0 64 64"><path fill="currentColor" d="M32 2l5 11 7-4-2 12 10-5-3 9 11 2-9 8 4 4-14 1 2 8-9-5v19h-4V43l-9 5 2-8-14-1 4-4-9-8 11-2-3-9 10 5-2-12 7 4z"/></symbol>
     </defs>
   </svg>

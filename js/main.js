@@ -138,22 +138,18 @@
     // Hero intro
     var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
     tl.from('.hero__title .line > span', { yPercent: 110, duration: 1.1, stagger: .12 })
-      .from('.hero .eyebrow, .hero__lead, .hero__cta, .hero__facts li', { y: 24, opacity: 0, duration: .8, stagger: .08 }, '-=.7')
-      .from('.hero__badge', { x: -30, opacity: 0, duration: .8 }, '-=.6');
-    if (window.matchMedia('(min-width: 901px)').matches) {
-      tl.from('.hero__arch', { clipPath: 'inset(100% 0 0 0 round 999px 999px 32px 32px)', duration: 1.4, ease: 'power4.inOut', clearProps: 'clipPath' }, 0);
-    } else {
-      tl.from('.hero__video', { opacity: 0, scale: 1.12, duration: 1.6, ease: 'power2.out' }, 0);
-    }
+      .from('.hero .pill, .hero__lead, .hero__cta, .hero__facts li', { y: 24, opacity: 0, duration: .8, stagger: .08, clearProps: 'transform,opacity' }, '-=.7')
+      .from('.hero__arch', { clipPath: 'inset(100% 0 0 0 round 999px 999px 36px 36px)', duration: 1.4, ease: 'power4.inOut', clearProps: 'clipPath' }, 0)
+      .from('.float, .sticker, .mini-card', { opacity: 0, duration: .7, stagger: .12, clearProps: 'opacity' }, '-=.6');
 
-    // Hero image subtle parallax (desktop)
+    // Scroll-linked motion (desktop)
     ScrollTrigger.matchMedia({
-      '(min-width: 901px)': function () {
-        gsap.to('.hero__video', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-        gsap.to('.lunch__plates .plate--1', { rotate: 25, ease: 'none', scrollTrigger: { trigger: '.lunch', scrub: true } });
-        gsap.to('.lunch__plates .plate--2', { rotate: -20, y: 40, ease: 'none', scrollTrigger: { trigger: '.lunch', scrub: true } });
-        gsap.to('.lunch__plates .plate--3', { rotate: 15, y: -30, ease: 'none', scrollTrigger: { trigger: '.lunch', scrub: true } });
-        gsap.to('.about__img--a img', { yPercent: -8, scale: 1.12, ease: 'none', scrollTrigger: { trigger: '.about', scrub: true } });
+      '(min-width: 981px)': function () {
+        gsap.to('.hero__photo', { yPercent: 6, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+        gsap.to('.lunch__visual .plate--1', { rotate: 25, ease: 'none', scrollTrigger: { trigger: '.lunch', scrub: true } });
+        gsap.to('.lunch__visual .plate--2', { rotate: -20, y: 40, ease: 'none', scrollTrigger: { trigger: '.lunch', scrub: true } });
+        gsap.to('.lunch__visual .plate--3', { rotate: 15, y: -30, ease: 'none', scrollTrigger: { trigger: '.lunch', scrub: true } });
+        gsap.to('.about__img--b', { y: -40, ease: 'none', scrollTrigger: { trigger: '.about', scrub: true } });
       }
     });
 
@@ -163,6 +159,9 @@
     });
 
     // Staggered grids
+    // category tiles have CSS hover transforms, so fade only
+    gsap.from('.cat', { opacity: 0, duration: .8, stagger: .08, clearProps: 'opacity', scrollTrigger: { trigger: '.cats__grid', start: 'top 85%', once: true } });
+
     ['.dishes', '.semi__grid'].forEach(function (sel) {
       var grid = $(sel);
       if (!grid) return;
